@@ -1,0 +1,60 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Source Sans 3", system-ui, sans-serif;
+  background: #fbf8f5;
+  color: #2a2521;
+  -webkit-font-smoothing: antialiased;
+}
+
+input,
+select,
+textarea,
+button {
+  font-family: inherit;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+@keyframes p1fade {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Responsive: collapse multi-column grids on narrower viewports */
+@media (max-width: 900px) {
+  .grid-collapse-1 {
+    grid-template-columns: 1fr !important;
+  }
+  .grid-collapse-4 {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+@media (max-width: 560px) {
+  .grid-collapse-4 {
+    grid-template-columns: 1fr !important;
+  }
+}
